@@ -20,7 +20,7 @@
 }
 
 .poza5 {
-    background-image: url(C:\Users\FRO\Documents\Website\starter\src\assets\Staples_High_School,_Westport,_CT.jpg);
+    background-image: url("../assets/Staples_High_School,_Westport,_CT.jpg");
     width: 60%;
     height: 50vh;
     background-size: cover;

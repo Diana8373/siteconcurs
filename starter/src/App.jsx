@@ -6,6 +6,7 @@ import Test from './test/test.jsx'
 import Tehno from './Tehno/tehno.jsx'
 import Scoala from './scoala/scoala.jsx'
 import Lucruri3 from './3lucruri/3lucruri.jsx'
+import Resurse from './resurse/resurse.jsx'
 import { HashRouter as Router, Routes, Route } from 'react-router-dom'
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <Route path="/tehno" element={<Tehno/>}/>
         <Route path="/scoala" element={<Scoala/>}/>
         <Route path="/3lucruri" element={<Lucruri3/>}/>
+        <Route path="/resurse" element={<Resurse/>}/>
       </Routes>
     </Router>
   );
